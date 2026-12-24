@@ -54,7 +54,7 @@ export const DATA = {
   ],
   navbar: [{ href: "/", icon: HomeIcon, label: "首页" }],
   contact: {
-    email: "3364451258@qq.com",
+    email: "liuhangyv@qq.com",
     tel: "",
     social: {
       GitHub: {
@@ -77,7 +77,7 @@ export const DATA = {
       },
       邮箱: {
         name: "邮箱",
-        url: "mailto:3364451258@qq.com",
+        url: "mailto:liuhangyv@qq.com",
         icon: Icons.email,
         navbar: true,
       },
