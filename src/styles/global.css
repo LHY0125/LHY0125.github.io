@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  font-family:
+    'IBM Plex Mono', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC',
+    monospace;
+}
